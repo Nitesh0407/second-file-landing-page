@@ -1,0 +1,310 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+  .navbar {
+      background: #ffffff;
+      text-align: center;
+    }
+    body{
+        padding-top: 60px;
+    }
+    .hero {
+      height: 100vh;
+      width: 100%;
+      background: url("image/marek-piwnicki-H90m9lW3SGw-unsplash.jpg") center/cover no-repeat;
+     position: relative;
+      display: flex;
+      align-items: center;}
+
+        .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.5);
+    }
+
+    .hero-content {
+      position: relative;
+      color: #fff;
+      text-align: center;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    .hero h1 {
+      font-size: 80px;
+      font-weight: 700px;
+    }
+
+    .hero p {
+      margin: 30px 0;
+      font-size: 1.7rem;
+    }
+    .features-section {
+  background: #fff;
+}
+
+
+.feature-box p {
+  font-size: 16px;
+  color: #555;
+}
+
+.icon-circle {
+  width: 80px;
+  height: 80px;
+  background: #5b84ff;
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  margin: auto;
+}
+
+.feature-box {
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 60px;
+    padding: 10px;
+}
+.about-section p {
+  color: #666;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+
+.about-list {
+  list-style: none;
+  padding: 0;
+}
+
+.about-list li {
+  margin-bottom: 10px;
+  position: relative;
+  padding-left: 22px;
+  color: #555;
+  font-size: 16px;
+}
+/* 
+.about-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  color: #4f7cff;
+  font-weight: bold;
+} */
+
+.Services-section{
+    background-color: #667eea;
+}
+.Service-box{
+    padding: 30px;
+}
+.service-box h5 {
+  font-weight: 600px;
+}
+
+.service-box p {
+  font-size: 15px;
+  opacity: 0.9;
+}
+.icon2-circle {
+  width: 90px;
+  height: 90px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+  font-size: 46px;
+}
+
+.gallery-img {
+  position: relative;
+  overflow: hidden;
+}
+
+.gallery-img img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  display: block; 
+  transition: 0.4s ease;
+}
+
+.hover-text {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0,0,0,0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: 0.2s;
+}
+
+.hover-text h4 {
+  color: #fff;
+  text-transform: uppercase;
+}
+
+
+.gallery-img:hover .hover-text {
+  opacity: 1;
+}
+
+.testimonial-section {
+    background-color: #f8f9fa;
+}
+
+.section-title {
+  font-weight: 700;
+  letter-spacing: 1px;
+  position: relative;
+  margin-bottom: 40px;
+}
+
+.testimonial-item {
+  text-align: center;
+  padding: 0 15px;
+}
+
+.testimonial-item img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+
+.testimonial-item p {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.7;
+  font-style: italic;
+}
+
+.testimonial-item h6 {
+  margin-top: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #555;
+}
+
+
+
+.team-section {
+  background-color: #fff;
+}
+
+.team-card {
+  background: #fff;
+  padding: 20px
+}
+
+.team-card img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.team-card h3 {
+  font-size: 20px;
+  margin-bottom: 5px;
+}
+
+.team-card p {
+  font-size: 16px;
+  color: #555;
+}
+.contact-section {
+      padding: 100px 0;
+      background-color: #6372ff;
+      margin-bottom: 20px;
+      height: auto;
+    }
+
+    .contact-section h2 {
+      color: #fff;
+      font-weight: 700px;
+     
+    }
+
+    .contact-section p {
+      color: #eaeaff;
+    }
+
+
+    .custom-input {
+      border: none;
+      border-radius: 4px;
+      padding: 12px 14px;
+    }
+
+
+    
+    .send-btn {
+      border: 2px solid #fff;
+      background-color: #6372ff;
+      color: #fff;
+      padding: 10px 35px;
+      border-radius: 30px;
+      transition: 0.3s ease;
+    }
+
+    .send-btn:hover {
+      background: #fff;
+      color: #000;
+    }
+    .info-item {
+      display: flex;
+      gap: 15px;
+      margin-bottom: 25px;
+      color: #fff;
+    }
+
+    .info-item i {
+      font-size: 18px;
+      margin-top: 5px;
+    }
+
+  
+
+
+    .social-icons {
+      margin-top: 60px;
+      text-align: center;
+    }
+
+    .social {
+      width: 45px;
+      height: 45px;
+      border: 2px solid rgba(255,255,255,0.7);
+      border-radius: 50%;
+      display:inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      margin: 0 8px;
+      text-decoration: none;
+    }
+
+    .social:hover {
+      background: #fff;
+      color: #6372ff;
+   
+    }
+  .footer{
+    margin-bottom: 20px;
+    padding: 10px;
+  }
+.footer{
+ display: flex;
+ text-align: center;
+}
